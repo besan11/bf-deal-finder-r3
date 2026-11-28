@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealScope — Black Friday 2026 deal finder</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="mast">
+  <div class="brand"><a href="#/">DEALSCOPE</a><span class="tag">Black Friday 2026 · every price checked by hand</span></div>
+  <nav class="mast-nav"><a href="#/">All deals</a><a href="#/compare">Compare prices</a></nav>
+</header>
+<div class="stats" id="stats" aria-label="Deal finder totals"></div>
+<div class="filters" role="search">
+  <input id="q" type="search" placeholder="Search a product or store…" aria-label="Search deals">
+  <select id="cat" aria-label="Filter by category"></select>
+  <select id="store" aria-label="Filter by store"></select>
+  <select id="disc" aria-label="Filter by discount">
+    <option value="">Any discount</option>
+    <option value="40">40% off or more</option>
+    <option value="25">25% off or more</option>
+    <option value="low">All-time lows only</option>
+  </select>
+  <select id="sort" aria-label="Sort deals">
+    <option value="save">Biggest $ savings first</option>
+    <option value="pct">Biggest % off first</option>
+    <option value="low">Lowest price first</option>
+    <option value="high">Highest price first</option>
+  </select>
+</div>
+
+<main id="view-main">
+  <div class="layout">
+    <section class="deals">
+      <p class="count" id="count"></p>
+      <div class="grid" id="grid"></div>
+    </section>
+    <aside class="rail">
+      <section class="panel">
+        <h2>Top 5 biggest savings</h2>
+        <ol class="top5" id="top5"></ol>
+      </section>
+      <section class="panel">
+        <h2>Same product, best price</h2>
+        <div id="compare"></div>
+        <p class="more"><a href="#/compare">See the full comparison table &rarr;</a></p>
+      </section>
+      <section class="panel">
+        <h2>How to read a deal</h2>
+        <ul class="legend">
+          <li><span class="pill low">NEW LOW</span> the source itself calls it the lowest price ever</li>
+          <li><span class="pill strong">STRONG</span> 40% off or more</li>
+          <li><span class="pill good">GOOD</span> 25% to 39% off</li>
+          <li><span class="pill fair">FAIR</span> under 25% off — a real cut, not a bargain</li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+  <footer class="foot">Every price was read at its store or in a deals source naming the store, on 28 Nov 2026 — the source is on each card. Streaming savings are per month, not counted in the total. Prices can change; check the store before you buy.</footer>
+</main>
+
+<main id="view-compare" hidden>
+  <div class="layout single">
+    <section class="panel wide">
+      <h2>Same product, compared across stores</h2>
+      <div id="compare-full"></div>
+      <h2>Top 5 biggest savings</h2>
+      <ol class="top5" id="top5-full"></ol>
+      <p><a href="#/">&larr; Back to all deals</a></p>
+    </section>
+  </div>
+</main>
+
+<main id="view-deal" hidden>
+  <div class="layout single">
+    <section class="panel wide" id="deal"></section>
+  </div>
+</main>
+</body>
+</html>

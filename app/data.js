@@ -1,0 +1,120 @@
+// DealScope data: every deal was read and its price verified by the maker on
+// 28 Nov 2026 from the named source. Row shape:
+// [name, store key, category, sale $, usual $, all-time low 1/0, per-month 1/0,
+//  store search terms, source code, one-line why it is a deal]
+// Sale is always below usual; the discount is computed in app.js, never typed.
+export const CHECKED = "28 Nov 2026";
+export const DEALS = [
+// TVs
+["LG C6 OLED TV 65-inch","amazon","TV",1275,2700,1,0,"LG+C6+OLED+TV+65","W","Lowest price since November began"],
+["LG C6 OLED TV 55-inch","bestbuy","TV",999.99,1999.99,0,0,"LG+C6+OLED+TV+55","D","Half price on the 55-inch OLED"],
+["Samsung S84H OLED TV 65-inch","bestbuy","TV",999.99,2099.99,0,0,"Samsung+S84H+OLED+TV+65","D","$1,100 off the 65-inch OLED"],
+["Hisense CanvasTV 55-inch","amazon","TV",697.99,1499.99,0,0,"Hisense+CanvasTV+55","V","Art TV at less than half price"],
+["VIZIO 75-inch QLED 4K TV","walmart","TV",348,428,0,0,"VIZIO+75+QLED+4K+TV","N","Big-screen QLED under $350"],
+["Vizio 50-inch 4K Quantum TV","walmart","TV",198,248,0,0,"Vizio+50+4K+Quantum+TV","N","50-inch 4K for under $200"],
+["Hisense H5R1 75-inch Roku TV","walmart","TV",328,668,0,0,"Hisense+H5R1+75+Roku+TV","M","75-inch 4K Roku TV, half price"],
+// Laptops and computing
+["Lenovo Legion Pro 7i Gen 10 RTX 5080","lenovo","LAP",3999.99,5862.99,0,0,"Legion+Pro+7i+Gen+10","L","RTX 5080, 32GB, 2TB — $1,863 under list"],
+["Lenovo Legion Pro 5i Gen 10","lenovo","LAP",1649.99,2666.99,0,0,"Legion+Pro+5i+Gen+10","D","Gaming laptop, $1,017 off"],
+["Lenovo IdeaPad Slim 3i 15.6-inch","bestbuy","LAP",629.99,1299.99,0,0,"Lenovo+IdeaPad+Slim+3i","D","52% off the everyday laptop"],
+["MacBook Air M5 13-inch","amazon","LAP",1049,1299,0,0,"MacBook+Air+M5+13","W","$250 off Apple's latest Air"],
+["MacBook Neo","amazon","LAP",649,699,0,0,"MacBook+Neo","W","Budget Mac laptop, $50 off"],
+["Mac mini M6","amazon","LAP",779,899,0,0,"Mac+mini+M6","D","Desktop Mac, $120 off"],
+["Mac Studio M5 Max","apple","LAP",1799,1999,0,0,"Mac+Studio+M5+Max","W","$200 off the M5 Max desktop"],
+["Dell XPS 13","dell","LAP",550,750,0,0,"XPS+13","W","$200 off the XPS 13"],
+["Dell 15.6-inch Touchscreen Laptop i5","walmart","LAP",429,849.99,0,0,"Dell+15.6+touchscreen+laptop+i5","M","Half price: i5, 8GB, 512GB SSD"],
+["Apple iPad 11-inch A16 128GB","walmart","LAP",379,449,0,0,"iPad+11+A16+128GB","N","$70 off the newest base iPad"],
+["Samsung Galaxy Tab S11 128GB","samsung","LAP",700,1000,0,0,"Galaxy+Tab+S11","9","$300 off the flagship tablet"],
+["Samsung ViewFinity S7 32-inch 4K Monitor","bestbuy","LAP",199.99,299.99,0,0,"Samsung+ViewFinity+S7+32","D","$100 off the 4K monitor"],
+// Phones
+["Google Pixel 11 Pro XL","google","PHN",899,1299,0,0,"Pixel+11+Pro+XL","W","$400 off the big Pixel"],
+["Google Pixel 11 Pro","google","PHN",799,1099,0,0,"Pixel+11+Pro","9","$300 off the Pro"],
+["Google Pixel 11","google","PHN",699,899,0,0,"Pixel+11","9","$200 off the base Pixel"],
+["Samsung Galaxy Z Fold 8 512GB","samsung","PHN",1650,2100,1,0,"Galaxy+Z+Fold+8+512GB","9","All-time low on the 512GB foldable"],
+["Samsung Galaxy S26 Ultra 256GB","samsung","PHN",950,1400,0,0,"Galaxy+S26+Ultra+256GB","9","$450 off the Ultra flagship"],
+["Samsung Galaxy S26 FE 128GB","samsung","PHN",500,700,0,0,"Galaxy+S26+FE+128GB","9","$200 off the FE"],
+["iPhone 17","apple","PHN",599,799,0,0,"iPhone+17","T","$200 off, no trade-in needed"],
+// Wearables
+["Apple Watch Series 12 42mm GPS","walmart","WEAR",299,399,0,0,"Apple+Watch+Series+12+42mm","N","$100 off the newest Watch"],
+["Google Pixel Watch 5 41mm","google","WEAR",300,400,0,0,"Pixel+Watch+5+41mm","9","$100 off the Pixel Watch"],
+["Oura Ring 5","oura","WEAR",299,399,0,0,"Oura+Ring+5","W","$100 off the smart ring"],
+["Garmin Lily 2 Active","rei","WEAR",249.99,299.99,1,0,"Garmin+Lily+2+Active","V","Lowest price to date at REI"],
+["Garmin Vivoactive 6","rei","WEAR",249.99,299.99,1,0,"Garmin+Vivoactive+6","V","All-time low at REI"],
+// Audio
+["Apple AirPods Pro 3","amazon","AUD",149,249,1,0,"AirPods+Pro+3","W","All-time low, $100 off"],
+["Apple AirPods Max 2","amazon","AUD",419,549,0,0,"AirPods+Max+2","W","$130 off the over-ears"],
+["Apple AirPods 4","walmart","AUD",89,129.99,0,0,"AirPods+4","G","$41 off the base buds"],
+["Beats Studio Pro","walmart","AUD",99,349.99,0,0,"Beats+Studio+Pro","G","$251 off the flagship Beats"],
+["Beats Solo Buds","walmart","AUD",34,79.99,0,0,"Beats+Solo+Buds","G","Budget buds under $35"],
+["Sony WH-CH720N","bestbuy","AUD",88,178,0,0,"Sony+WH-CH720N","D","Noise cancelling for $88"],
+["Sonos Arc Ultra","sonos","AUD",849,1099,0,0,"Arc+Ultra","W","$250 off the flagship soundbar"],
+["Nothing Headphone (a)","nothing","AUD",109,199,0,0,"Nothing+Headphone+a","W","$90 off the new Nothing cans"],
+["Samsung Galaxy Buds 4 Pro","samsung","AUD",170,250,1,0,"Galaxy+Buds+4+Pro","9","All-time low on the Pro buds"],
+// Home cleaning
+["Dyson V9 Motorbar","amazon","HOME",269.95,599.99,0,0,"Dyson+V9+Motorbar","P","55% off the cordless stick"],
+["Dyson V15 Detect","amazon","HOME",598.5,849.99,1,0,"Dyson+V15+Detect","P","Lowest price on this listing"],
+["Dyson Cyclone V10 Origin","amazon","HOME",328.69,479.99,0,0,"Dyson+Cyclone+V10+Origin","P","32% off the V10"],
+["Dyson Gen5detect Extra","costco","HOME",649.99,889.99,0,0,"Dyson+Gen5detect+Extra","Y","$240 off for Costco members"],
+["Shark PowerDetect NeverTouch Robot","amazon","HOME",349.99,899.99,0,0,"Shark+PowerDetect+NeverTouch","P","$550 off the robot vacuum-mop"],
+["Shark AI Ultra Robot Vacuum","amazon","HOME",259.99,549.99,0,0,"Shark+AI+Ultra+Robot+Vacuum","I","53% off the self-empty robot"],
+["Shark Detect Lift-Away Upright","walmart","HOME",144,380,0,0,"Shark+Detect+Lift-Away","N","$236 off the upright"],
+["Roborock Qrevo 2 Pro","roborock","HOME",450,800,0,0,"Qrevo+2+Pro","W","$350 off the robot mop-vac"],
+["Eufy Omni C28","eufy","HOME",380,800,0,0,"Omni+C28","V","$420 off the all-in-one robot"],
+["Shark TurboBlade Fan","amazon","HOME",200,400,0,0,"Shark+TurboBlade","C","50% off the bladeless fan"],
+// Kitchen
+["KitchenAid Deluxe 4.5-qt Stand Mixer","walmart","KIT",279,449.99,0,0,"KitchenAid+Deluxe+4.5+Stand+Mixer","I","$171 off the tilt-head mixer"],
+["KitchenAid Artisan 5-qt Stand Mixer","amazon","KIT",349,499.99,0,0,"KitchenAid+Artisan+5+Stand+Mixer","P","30% off the classic Artisan"],
+["KitchenAid 5.5-qt Bowl-Lift Mixer","amazon","KIT",299.99,499.99,0,0,"KitchenAid+5.5+Bowl-Lift+Mixer","P","$200 off the bowl-lift"],
+["KitchenAid Classic 4.5-qt Stand Mixer","amazon","KIT",279.99,399.99,0,0,"KitchenAid+Classic+4.5+Stand+Mixer","P","30% off the Classic"],
+["KitchenAid 10-pc Stainless Cookware","amazon","KIT",384.99,549.99,0,0,"KitchenAid+10+piece+cookware","P","$165 off the steel set"],
+["Ninja Flip SP151 Toaster Oven + Air Fryer","amazon","KIT",140,249.99,0,0,"Ninja+Flip+SP151","I","44% off the flip-up oven"],
+["Ninja Air Fryer XL","amazon","KIT",89.99,179.99,0,0,"Ninja+Air+Fryer+XL","P","Half price on the XL fryer"],
+["Ninja Double Oven Pro Smart XL","amazon","KIT",249.99,379.99,0,0,"Ninja+Double+Oven+Pro","P","$130 off the double oven"],
+["Ninja AutoBarista Pro","costco","KIT",659.99,819.99,0,0,"Ninja+AutoBarista+Pro","Y","$160 off for Costco members"],
+["Great Jones Dutchess Oven","greatjones","KIT",75,250,0,0,"Dutchess+Oven","W","70% off the Dutch oven"],
+["Typhur Dome 2 Air Fryer","typhur","KIT",285,390,0,0,"Typhur+Dome+2","W","$105 off the smart fryer"],
+["HexClad 10-inch Hybrid Pan","amazon","KIT",110,149,0,0,"HexClad+10+inch+pan","C","Under $120 for only the 2nd time in 2026"],
+["Keurig K-Express Coffee Maker","walmart","KIT",35,59.99,0,0,"Keurig+K-Express","G","Single-serve brewer, $25 off"],
+// Beauty and personal care
+["Dyson Airwrap i.d.","dyson","BEAU",499.99,709.99,0,0,"Dyson+Airwrap+i.d.","P","$210 off the multi-styler"],
+["Dyson Airstrait","dyson","BEAU",399,499.99,0,0,"Dyson+Airstrait","P","$101 off the straightener"],
+["Dyson Supersonic Nural","dyson","BEAU",349.99,449.99,0,0,"Dyson+Supersonic+Nural","P","$100 off the hair dryer"],
+["Shark FlexStyle","shark","BEAU",229.99,369.99,0,0,"Shark+FlexStyle","P","$140 off the air styler"],
+["Philips Sonicare 4100","amazon","BEAU",30,40,0,0,"Philips+Sonicare+4100","C","$10 off the electric brush"],
+// Gaming
+["Nintendo Switch 2 + Mario Kart World","amazon","GAME",499,549.99,0,0,"Nintendo+Switch+2+Mario+Kart","V","$51 off the bundle vs buying separately"],
+["Turtle Beach Airlite Fit Headset","turtlebeach","GAME",14,27,0,0,"Airlite+Fit","T","Gaming headset under $15"],
+["Rune Factory: Guardians of Azuma","nintendo","GAME",29,39,0,0,"Rune+Factory+Guardians+of+Azuma","T","$10 off the Switch game"],
+["GameSir Super Nova Controller","gamesir","GAME",35,49,0,0,"Super+Nova+Controller","T","$14 off the wireless controller"],
+["Luigi's Mansion 2 HD","nintendo","GAME",39,59,0,0,"Luigi's+Mansion+2+HD","T","$20 off the Switch remake"],
+// Smart home
+["Google Home Speaker","google","SMART",80,100,1,0,"Google+Home+Speaker","9","All-time low on the smart speaker"],
+["Amazon Fire TV Stick 4K (2026)","amazon","SMART",25,60,1,0,"Fire+TV+Stick+4K","9","58% off, all-time low"],
+["Anker 100W Universal Charger","anker","SMART",59.99,79.99,0,0,"Anker+100W+Universal+Charger","V","$20 off the 100W charger"],
+["SwitchBot Bot","switchbot","SMART",23.99,33.99,0,0,"SwitchBot+Bot","V","Smart button pusher, $10 off"],
+["Apple AirTag 2nd Gen","amazon","SMART",18,29,1,0,"AirTag+2nd+Gen","C","All-time low on the tracker"],
+["Apple Pencil USB-C","walmart","SMART",49,79,0,0,"Apple+Pencil+USB-C","N","$30 off the USB-C Pencil"],
+["Blink Battery Doorbell 2K+","amazon","SMART",34.99,69.99,1,0,"Blink+Battery+Doorbell+2K","R","Record low on the 2K doorbell"],
+["Hatch Sleep Clock","hatch","SMART",188,250,0,0,"Hatch+Sleep+Clock","W","$62 off the sleep clock"],
+["SlumberPod with Fan","slumberpod","SMART",154,220,0,0,"SlumberPod+Fan","W","$66 off the sleep pod"],
+["Wahoo Kickr V6 Smart Trainer","rei","SMART",679.99,849.99,0,0,"Wahoo+Kickr+V6","V","$170 off the smart trainer"],
+// Gadgets
+["Xteink X4 E-Reader","amazon","TECH",55,110,0,0,"Xteink+X4+e-reader","V","Half price on the e-reader"],
+// Travel
+["Away Bigger Carry-On","away","TRAV",221,295,0,0,"Bigger+Carry-On","W","25% off the big suitcase"],
+["Away Carry-On 3","away","TRAV",278,328,0,0,"Carry-On+3","C","First discount on the carry-on"],
+// Fashion
+["The North Face Minoqua Down Jacket","northface","FASH",118,236,1,0,"Minoqua+Down+Jacket","C","50% off, lowest ever"],
+["Nike Pegasus 42","nike","FASH",65,140,1,0,"Pegasus+42","T","Lowest price it has ever been"],
+// Toys
+["LEGO Creator Red Panda Set","walmart","TOY",15,30,0,0,"LEGO+Creator+Red+Panda","N","Half price on the LEGO set"],
+["ThinkFun Gravity Maze","thinkfun","TOY",17,25,0,0,"Gravity+Maze","W","$8 off the puzzle game"],
+// Small finds
+["Chipolo Card Tracker","chipolo","TECH",33,39,0,0,"Chipolo+Card","W","Wallet tracker, $6 off"],
+["Lifepro Sonic Massage Gun","lifepro","TECH",51,60,0,0,"Lifepro+Sonic+Massage+Gun","W","Massage gun, $9 off"],
+["JisuLife Neck Fan","jisulife","TECH",25,34,0,0,"JisuLife+Neck+Fan","W","Hands-free fan, $9 off"],
+["Moft Snap Duo Stand","moft","TECH",32,40,0,0,"Moft+Snap+Duo","W","Phone stand, $8 off"],
+// Streaming (per-month savings; not counted in the total)
+["Disney+ and Hulu Bundle","disney","SUB",4.99,12.99,0,1,"","V","$8 a month off the bundle"],
+["HBO Max (ad-supported)","hbo","SUB",5.49,10.99,0,1,"","V","$5.50 a month off Max"],
+];
